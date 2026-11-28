@@ -1,0 +1,13 @@
+name = input("What is your name?\n")
+favorite_color = input("What is your favorite color?\n")
+first_pet = input("What is the name of your first pet?\n")
+maiden_name = input("What is your mother's maiden name?\n")
+school = input("What is the name of your first school?\n")
+
+output_file = open("hackme.txt", "w")
+output_file.write(f"Name: {name}\n")
+output_file.write(f"Favorite Color: {favorite_color}\n")
+output_file.write(f"First Pet: {first_pet}\n")
+output_file.write(f"Mother's Maiden Name: {maiden_name}\n")
+output_file.write(f"First School: {school}\n")
+output_file.close()
