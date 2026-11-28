@@ -1,0 +1,3 @@
+Hello from Python
+My name is Nqobile
+I made this file in VS Code

@@ -1,0 +1,5 @@
+my_file = open("my_file.txt", "w")
+my_file.write("Hello from Python\n")
+my_file.write("My name is Nqobile\n")
+my_file.write("I made this file in VS Code\n")
+my_file.close()
